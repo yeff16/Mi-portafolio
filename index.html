@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/input.css" />
+    <title>Yeferson Adames - Portafolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-900 text-white overflow-x-hidden relative">
+    <div class="fixed top-0 left-0 w-full h-full -z-10 overflow-hidden">
+      <img
+        src="https://wallpapers.com/images/high/4k-programming-write-code-p3s787da7mmqpbrr.webp"
+        alt="Fondo visual"
+        class="w-full h-full object-cover"
+      />
+    </div>
+
+    <!-- HEADER -->
+    <header class="fixed top-0 w-full z-50 bg-black/70 backdrop-blur-md px-6 py-4 flex
+      justify-between items-center">
+      <h1 class="text-xl font-bold text-cyan-400">Yeferson Adames</h1>
+      <nav class="space-x-5 text-cyan-300 font-medium hidden md:block">
+        <a href="#sobre-mi" class="hover:text-white">Sobre mí</a>
+        <a href="#experiencia" class="hover:text-white">Experiencia</a>
+        <a href="#proyectos" class="hover:text-white">Proyectos</a>
+        <a href="#contacto" class="hover:text-white">Contacto</a>
+      </nav>
+
+      <!-- NAV MÓVIL -->
+      <nav class="flex space-x-4 md:hidden">
+        <a href="#sobre-mi">
+          <img src="./images/about.png" alt="Sobre mí" class="w-6 h-6" />
+        </a>
+        <a href="#experiencia">
+          <img src="./images/experiencie.png" alt="Experiencia" class="w-6 h-6" />
+        </a>
+        <a href="#proyectos">
+          <img src="./images/projects.png" alt="Proyectos" class="w-6 h-6" />
+        </a>
+        <a href="#contacto">
+          <img src="./images/Contact.png" alt="Contacto" class="w-6 h-6" />
+        </a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="h-screen flex items-center justify-center relative px-6">
+      <div class="absolute inset-0 bg-black/60"></div>
+      <div class="relative z-10 text-center animate-fade-in">
+        <h2 class="typing text-cyan-400 text-4xl md:text-6xl font-bold mb-4">
+          Hola, soy Yeferson Adames
+        </h2>
+
+        <p class="text-xl text-gray-300 max-w-xl mx-auto animate-fade-in">
+          Tu programador de confianza. Un Joven que busca crecer y aportar con
+          soluciones creativas en el mundo del desarrollo web y diseño.
+        </p>
+        <img
+          src="./images/GAVI.jpg"
+          alt="Perfil de Yeferson"
+          class="mx-auto mt-8 w-48 h-48 rounded-full object-cover border-4 border-cyan-500"
+        />
+        <a
+          href="#proyectos"
+          class="mt-6 inline-block bg-cyan-500 hover:bg-cyan-600 text-white px-6 py-2 rounded transition"
+          >Ver proyectos</a
+        >
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="py-20 px-6 bg-black/80">
+      <h3 class="text-3xl font-semibold mb-6 text-center text-cyan-400">
+        Sobre mí
+      </h3>
+      <div class="max-w-4xl mx-auto text-center text-gray-300">
+        <p>
+          Soy estudiante del 5to semestre de Ingeniería en Informática en la
+          Universidad Nacional Experimental Rómulo Gallegos. Me apasiona
+          aprender cosas nuevas, explorar herramientas creativas y mejorar
+          constantemente mis habilidades. Tengo experiencia en diseño web con
+          HTML y CSS, y también disfruto crear contenido visual para publicidad
+          y redes sociales usando herramientas como Canva. Me gusta combinar lo
+          técnico con lo estético, buscando siempre que cada proyecto tenga
+          impacto y personalidad. Estoy en formación, pero con una visión clara:
+          crecer como desarrollador y diseñador, aportar soluciones funcionales
+          y visuales, y seguir aprendiendo cada día.
+        </p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia" class="py-20 px-6 bg-gray-900">
+      <h3 class="text-3xl font-semibold mb-6 text-center text-cyan-400">
+        Experiencia
+      </h3>
+      <div class="max-w-4xl mx-auto space-y-6">
+        <div class="bg-gray-800 p-6 rounded shadow">
+          <h4 class="text-xl font-bold">
+            Desarrollador Full Stack en formación
+          </h4>
+          <p class="text-gray-400 text-sm">Maracay, 2024 - Actualidad</p>
+          <p class="mt-2 text-gray-300">
+            Interfaces responsivas con HTML, Tailwind y animaciones visuales
+            para portafolios y sitios personales.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="py-20 px-6 bg-black/80">
+      <h3 class="text-3xl font-semibold mb-10 text-center text-cyan-400">
+        Proyectos
+      </h3>
+      <div
+        class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 justify-items-center"
+      >
+        <!-- Instagram Clone -->
+        <div
+          class="bg-gray-800 rounded overflow-hidden shadow-lg w-full max-w-md"
+        >
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVV45VACf532-X5rhlSkqLVpqdov2ThZG7ag&s"
+            alt="Instagram Clone"
+            class="w-full h-48 object-cover animate-fade-in"
+          />
+          <div class="p-4">
+            <h4 class="text-xl font-bold text-white">Instagram Clone</h4>
+            <p class="text-gray-400 text-sm">
+              Clon funcional con HTML, CSS y SASS para el diseño responsive
+              inspirado en la interfaz original.
+            </p>
+            <a
+              href="https://github.com/yeff16/Instagram.git"
+              target="_blank"
+              class="text-cyan-400 hover:underline mt-2 inline-block"
+              >Ver proyecto</a
+            >
+          </div>
+        </div>
+
+        <!-- YouTube Clone -->
+        <div
+          class="bg-gray-800 rounded overflow-hidden shadow-lg w-full max-w-md"
+        >
+          <img
+            src="data:image/jpeg;base64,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"
+            alt="YouTube Clone"
+            class="w-full h-48 object-cover animate-fade-in"
+          />
+          <div class="p-4">
+            <h4 class="text-xl font-bold text-white">YouTube Clone</h4>
+            <p class="text-gray-400 text-sm">
+              Clon visual de YouTube con estructura HTML y estilos adaptados con
+              CSS.
+            </p>
+            <a
+              href="https://github.com/yeff16/Yutuyef.git"
+              target="_blank"
+              class="text-cyan-400 hover:underline mt-2 inline-block"
+              >Ver proyecto</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-20 px-6 bg-gray-900 text-center">
+      <h3 class="text-3xl font-semibold mb-6 text-cyan-400">Contáctame</h3>
+      <p class="text-gray-300 mb-4">¿Tienes un proyecto o idea? Hablemos.</p>
+      <a
+        href="mailto:yefersone.pineda1@gmail.com"
+        class="text-cyan-400 hover:underline block mb-6"
+      >
+        yefersone.pineda1@gmail.com
+      </a>
+
+      <p class="text-gray-300 mb-4">También puedes encontrarme en:</p>
+
+      <div class="flex flex-wrap justify-center items-center gap-6">
+        <!-- GitHub -->
+        <a
+          href="https://github.com/yeff16"
+          target="_blank"
+          class="flex items-center gap-2 text-cyan-400 hover:text-white font-medium"
+        >
+          <img
+            src="https://img.icons8.com/liquid-glass/48/github.png"
+            alt="GitHub"
+            class="w-6 h-6"
+          />
+          GitHub
+        </a>
+
+        <!-- Instagram -->
+        <a
+          href="https://www.instagram.com/yefer.adames"
+          target="_blank"
+          class="flex items-center gap-2 text-cyan-400 hover:text-white font-medium"
+        >
+          <img
+            src="https://img.icons8.com/color/48/instagram-new--v1.png"
+            alt="Instagram"
+            class="w-6 h-6"
+          />
+          Instagram
+        </a>
+
+        <!-- WhatsApp -->
+        <a
+          href="https://wa.me/584127569308"
+          target="_blank"
+          class="flex items-center gap-2 text-cyan-400 hover:text-white font-medium"
+        >
+          <img
+            src="https://img.icons8.com/color/48/whatsapp--v1.png"
+            alt="WhatsApp"
+            class="w-6 h-6"
+          />
+          WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-6 text-center text-sm text-gray-500">
+      © 2025 Yeferson Adames · Portafolio personal
+    </footer>
+  </body>
+</html>
